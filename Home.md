@@ -24,4 +24,8 @@ Noch eine Lib für Statistiken, diesmal von Google.
 
 [https://developers.google.com/chart/interactive/docs/gallery/piechart](https://developers.google.com/chart/interactive/docs/gallery/piechart)
 
+## Lessons learned
+Da `npm start` beide Projekte (Front/Backend) auf dem gleichen Port (3000) starten möchte, muss man den Port, auf welchem gelauscht wird umstellen. Dafür einfach im Frontend-Projekt in der `package.json` die folgende Zeile wie folgt abändern: `"start": "PORT=3001 react-scripts start"`
+
+Damit sollte das Frontend-Projekt auf Port 3001 gestartet werden.
 
